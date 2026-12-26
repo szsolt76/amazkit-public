@@ -61,7 +61,7 @@ A fájlokat a [legújabb kiadás](https://github.com/szsolt76/amazkit-public/rel
 
 1. A Zepp alkalmazásban kapcsold be a fejlesztői módot: **Profil → Beállítások → Névjegy**, és koppints hétszer a
    Zepp logóra.
-2. Az AmazKitben nyomd meg **Az órára** gombot, és lépj be a Zepp-fiókodba. A belépés a Zepp saját oldalán
+2. Az AmazKitben nyomd meg az **Az órára** gombot, és lépj be a Zepp-fiókodba. A belépés a Zepp saját oldalán
    történik, a jelszavadat az AmazKit nem látja.
 3. A **Küldés az órára** gomb feltölti a számlapot, és QR-kódot készít.
 4. A Zeppben: **Profil → az órád → Fejlesztői mód → Szkennelés**, és olvasd be a QR-kódot. Ha ugyanazon a telefonon
