@@ -3,7 +3,7 @@
 **Számlapszerkesztő Amazfit (Zepp OS) órákhoz, Androidra, Windowsra és Linuxra.** Válassz a kész sablonok közül, vagy
 tervezz saját számlapot, próbáld ki élőben, majd küldd az órádra.
 
-**[⬇ Letöltés](https://github.com/szsolt76/amazkit-public/releases/latest)** · [Változások](CHANGELOG.md) ·
+**Új kiadás készül, a letöltés átmenetileg szünetel.** · [Változások](CHANGELOG.md) ·
 [Támogatás](https://revolut.me/szsolt76)
 
 ![Az AmazKit asztali szerkesztője](kepek/asztali.jpg)
@@ -48,7 +48,8 @@ Sok számlap mozog is:
 
 ## Telepítés
 
-A fájlokat a [legújabb kiadás](https://github.com/szsolt76/amazkit-public/releases/latest) oldalán találod.
+A letöltés átmenetileg szünetel, új kiadás készül. Ha megjelent, a fájlokat a
+[Releases](https://github.com/szsolt76/amazkit-public/releases) oldalon találod.
 
 | Rendszer | Fájl | Tudnivaló |
 |---|---|---|

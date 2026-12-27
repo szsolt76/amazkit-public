@@ -1,7 +1,0 @@
-{
-  "versionCode": 19,
-  "versionName": "2.16.0",
-  "url": "https://github.com/szsolt76/amazkit-public/releases/download/v2.16.0/AmazKit-2.16.0.apk",
-  "sha256": "c041ba771512136e3c1eefedc7e47fb1b5336e021211f190acb5f9c66500a3a4",
-  "notes": "Az első nyilvános kiadás.\n• A WebDAV-szinkron mappája tallózással is kiválasztható, és új mappa is létrehozható.\n• Mappaváltáskor a számlapok az új mappába is felkerülnek."
-}

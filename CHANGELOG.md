@@ -1,9 +1,11 @@
 # Változások
 
 Az AmazKit androidos, linuxos és windowsos változata közös verziószámot használ. A kiadások címkéje a
-verziószám (pl. `v2.16.0`). Az első nyilvános kiadás a 2.16.0, a korábbiak próbaverziók voltak.
+verziószám (pl. `v2.16.0`). A 2.16.0 előttiek próbaverziók voltak.
 
-## 2.16.0 – 2026-12-26
+## 2.16.0 – 2026-12-26 (visszavonva)
+A kiadást visszavontuk, módosított új kiadás készül.
+
 Az első nyilvános kiadás Androidra, Windowsra és Linuxra, a korábbi próbaverziók minden újdonságával
 (részletek lent).
 - Windows: elkészült a windowsos változat telepítővel, önfrissítéssel és WebDAV-szinkronnal. A telepítő
