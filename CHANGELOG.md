@@ -1,15 +1,23 @@
 # Változások
 
 Az AmazKit androidos, linuxos és windowsos változata közös verziószámot használ. A kiadások címkéje a
-verziószám (pl. `v2.16.0`). A 2.16.0 előttiek próbaverziók voltak.
+verziószám (pl. `v2.18.0`). A 2.18.0 előttiek próbaverziók voltak.
+
+## 2.18.0 – 2026-12-27
+Az első nyilvános kiadás Androidra, Windowsra és Linuxra, a korábbi próbaverziók minden újdonságával.
+- 63 mintaszámlap új, saját tervezésű rajzot kapott, a régi rajzok kikerültek az alkalmazásból.
+- A 77 mintaszámlapból 30 ingyenes, 47 támogatói kulccsal használható. A támogatói számlapok kulcs nélkül is
+  kipróbálhatók a Galériában. A szerkesztő többi funkciója ingyenes maradt.
+- A korábban mentett számlapokra a zárolás nem vonatkozik.
+- Új szűrők a Galériában: Ingyenes és Támogatói.
+- Windows: a telepítő nincs aláírva, ezért a Windows az első indításkor figyelmeztethet.
+
+## 2.17.0 – 2026-12-27 (próbaverzió)
+- Nyolc új mintaszámlap: négy letisztult és négy mozgó, így már 77 sablonból lehet választani.
 
 ## 2.16.0 – 2026-12-26 (visszavonva)
-A kiadást visszavontuk, módosított új kiadás készül.
-
-Az első nyilvános kiadás Androidra, Windowsra és Linuxra, a korábbi próbaverziók minden újdonságával
-(részletek lent).
-- Windows: elkészült a windowsos változat telepítővel, önfrissítéssel és WebDAV-szinkronnal. A telepítő
-  nincs aláírva, ezért a Windows az első indításkor figyelmeztethet.
+A kiadást visszavontuk, helyette a 2.18.0 készült el.
+- Windows: elkészült a windowsos változat telepítővel, önfrissítéssel és WebDAV-szinkronnal.
 - WebDAV-szinkron: a mappa a Tallózás gombbal is kiválasztható a tárhelyről, és új mappa is létrehozható.
 - Mappaváltáskor a számlapok az új mappába is felkerülnek, a régi fájlok megmaradnak.
 

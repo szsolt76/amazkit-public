@@ -10,7 +10,8 @@ tervezz saját számlapot, próbáld ki élőben, majd küldd az órádra.
 
 ## Mit tud?
 
-- **70 szerkeszthető sablon**, köztük mozgó, mutatós, tájképes és műszeres számlapok.
+- **77 szerkeszthető sablon**, köztük mozgó, mutatós, tájképes és műszeres számlapok. Ebből 30 ingyenes, 47
+  támogatói kulccsal használható ([részletek](#ingyenes-és-támogatói-számlapok)).
 - **Saját tervek:** időkijelzés, mutatók, képek, feliratok, animációk és az óra adatai, például pulzus, lépésszám,
   kalória, stressz, töltöttség, időjárás, napkelte és holdfázis.
 - **Galéria élő kipróbálással:** megnézheted a számlapot más időpontban, időjárásban és Always-on nézetben is.
@@ -28,9 +29,23 @@ tervezz saját számlapot, próbáld ki élőben, majd küldd az órádra.
 
 Sok számlap mozog is:
 
-| Világítótorony | Jeges tó | Sebességmérő |
+| Lakóautó | Kézi játékgép | Viharos tenger |
 |:---:|:---:|:---:|
-| ![Körbeforgó fénycsóva a Világítótorony számlapon](kepek/mozgo-vilagitotorony.gif) | ![Mozgó időjárásikon a Jeges tó számlapon](kepek/mozgo-jeges-to.gif) | ![A Sebességmérő számlap mozgás közben](kepek/mozgo-sebessegmero.gif) |
+| ![Úton lévő lakóautó a naplementében](kepek/mozgo-lakoauto.gif) | ![Ugráló figura a Kézi játékgép számlapon](kepek/mozgo-kezi-jatekgep.gif) | ![Villámlás a Viharos tenger számlapon](kepek/mozgo-viharos-tenger.gif) |
+
+## Ingyenes és támogatói számlapok
+
+A szerkesztő minden funkciója ingyenes. A 77 mintaszámlapból 30 kulcs nélkül is használható, a másik 47-et
+támogatói kulcs nyitja meg.
+
+**Ingyenes:** Neon lépsejt, Szivárványbuborék, Holdfényes sivatag, Versenykormány, Borostyánradar, Neonszámok,
+Számológép, Kézi játékgép, Színes ceruzák, Áramkör, Lakóautó, Jégvirág, Rajtlámpák, Pattogtatós, Csillagászati
+óra, Marsjáró, Fogaskoszorú, Letisztult, Krém, Két szín, Négy mező, Szintihullám, Tűzijáték, Akvárium,
+Hegygerinc, Klasszikus, Műszerfal, Plakát, Hóesés, Űr.
+
+A többi számlap a Galériában lakattal látszik. Ezeket kulcs nélkül is kipróbálhatod, de szerkeszteni, elemet
+átvenni belőlük és az órára küldeni csak érvényes kulccsal lehet. A Galériában az **Ingyenes** és a **Támogatói**
+szűrővel külön is megnézheted őket.
 
 ## Képernyőképek a telefonos felületről
 
@@ -83,7 +98,9 @@ Más modellhez egyedi kijelzőméret is megadható. Nem minden modellt próbált
 
 ## Támogatás
 
-Az AmazKit ingyenes, és minden funkciója korlátozás nélkül használható. Ha hasznos neked, a fejlesztését itt
-támogathatod: [revolut.me/szsolt76](https://revolut.me/szsolt76).
+Az AmazKit fejlesztését itt támogathatod: [revolut.me/szsolt76](https://revolut.me/szsolt76).
+
+A támogatói kulcs a 47 támogatói számlapot nyitja meg. A kulcsot az alkalmazásban, a **Főmenü → Támogatás** ablakban
+kell megadni, ott látod az eszközkódodat is. Az ellenőrzéshez nem kell internet.
 
 Kiadó és fejlesztő: **FlowSoft**
