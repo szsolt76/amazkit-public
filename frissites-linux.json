@@ -1,0 +1,15 @@
+{
+  "versionCode": 21,
+  "versionName": "2.18.0",
+  "notes": "63 mintaszámlap új rajzot kapott, és már 77 közül választhatsz. 30 ingyenes, 47 támogatói kulccsal használható.",
+  "files": {
+    "deb": {
+      "url": "https://github.com/szsolt76/amazkit-public/releases/download/v2.18.0/AmazKit-2.18.0-linux-amd64.deb",
+      "sha256": "80ef6e339ed94107636b029b5055959e110373e5fc6b1a821b6e0de5ab8305b8"
+    },
+    "appimage": {
+      "url": "https://github.com/szsolt76/amazkit-public/releases/download/v2.18.0/AmazKit-2.18.0-linux-x86_64.AppImage",
+      "sha256": "8137f3ddb5b8bf8def0d50546be46e85dfa5e12f774a735f975a0b096eccc17a"
+    }
+  }
+}
