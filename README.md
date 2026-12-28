@@ -15,12 +15,15 @@ tervezz saját számlapot, próbáld ki élőben, majd küldd az órádra.
 - **Saját tervek:** időkijelzés, mutatók, képek, feliratok, animációk és az óra adatai, például pulzus, lépésszám,
   kalória, stressz, töltöttség, időjárás, napkelte és holdfázis.
 - **Galéria élő kipróbálással:** megnézheted a számlapot más időpontban, időjárásban és Always-on nézetben is.
+- **Külön Always-on színek:** az elemek más színt kaphatnak az Always-on kijelzőn.
 - **Elemek átvétele:** bármelyik számlap elemeit vagy hátterét átviheted egy másikra.
 - **Mozgó és változó hátterek:** egyes számlapok az időjárást és a napszakot is követik.
 - **Testreszabás az órán:** a számlap színei és mezői az órán is cserélhetők, ha ezt a tervben engedélyezed.
 - **Magyar és angol számlapok**, egy kapcsolóval váltva.
 - **Számlapjaim:** minden terved külön mentődik, és WebDAV-tárhellyel (például Nextclouddal) a telefonod és a
   számítógéped között is szinkronizálható.
+- **Exportálás és importálás:** egy vagy több számlapot ZIP-fájlba menthetsz, képpel együtt, és bármelyik eszközön
+  visszatöltheted.
 - **Önfrissítés:** az alkalmazás szól, ha új verzió jelent meg.
 
 ## Mintaszámlapok

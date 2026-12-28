@@ -3,6 +3,15 @@
 Az AmazKit androidos, linuxos és windowsos változata közös verziószámot használ. A kiadások címkéje a
 verziószám (pl. `v2.18.0`). A 2.18.0 előttiek próbaverziók voltak.
 
+## 2.21.0 – 2026-12-28
+- Számlapok exportálása fájlba és importálása fájlból, WebDAV nélkül is. A ZIP-fájlba minden számlap mellé kép is
+  kerül. Androidon az exportált fájl rögtön meg is osztható.
+- Az importálás a már meglévő számlapot kihagyja, az eltérőt „(importált)” másolatként veszi fel, meglévőt nem ír felül.
+- Külön szín az Always-on kijelzőn: minden színezhető elemnél megadható a Szín fülön.
+- Windows, Linux: a Háttér menüpont elsőre megnyílik a bal oldali panelen, és mindig a megnyitott menüpont világít.
+
+A 2.20.0 és a 2.20.1 próbaverzió volt, az újdonságaik ebben a kiadásban vannak benne.
+
 ## 2.18.0 – 2026-12-27
 Az első nyilvános kiadás Androidra, Windowsra és Linuxra, a korábbi próbaverziók minden újdonságával.
 - 63 mintaszámlap új, saját tervezésű rajzot kapott, a régi rajzok kikerültek az alkalmazásból.
