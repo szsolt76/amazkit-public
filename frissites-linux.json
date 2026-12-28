@@ -1,15 +1,15 @@
 {
-  "versionCode": 21,
-  "versionName": "2.18.0",
-  "notes": "63 mintaszámlap új rajzot kapott, és már 77 közül választhatsz. 30 ingyenes, 47 támogatói kulccsal használható.",
+  "versionCode": 24,
+  "versionName": "2.21.0",
+  "notes": "Számlapok exportálása fájlba és importálása, külön szín az Always-on kijelzőn. Javított bal oldali menü.",
   "files": {
     "deb": {
-      "url": "https://github.com/szsolt76/amazkit-public/releases/download/v2.18.0/AmazKit-2.18.0-linux-amd64.deb",
-      "sha256": "80ef6e339ed94107636b029b5055959e110373e5fc6b1a821b6e0de5ab8305b8"
+      "url": "https://github.com/szsolt76/amazkit-public/releases/download/v2.21.0/AmazKit-2.21.0-linux-amd64.deb",
+      "sha256": "7d2424be1a61f1f02f1139dc796dc6f9d1a58b0099342c13ada402e95e34c167"
     },
     "appimage": {
-      "url": "https://github.com/szsolt76/amazkit-public/releases/download/v2.18.0/AmazKit-2.18.0-linux-x86_64.AppImage",
-      "sha256": "8137f3ddb5b8bf8def0d50546be46e85dfa5e12f774a735f975a0b096eccc17a"
+      "url": "https://github.com/szsolt76/amazkit-public/releases/download/v2.21.0/AmazKit-2.21.0-linux-x86_64.AppImage",
+      "sha256": "e46e98ca3b3dd1d937a0f1bc60cb3fefe8df545a8d31aa0a6952ce4f01268d6a"
     }
   }
 }

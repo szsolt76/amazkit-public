@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
-  "versionName": "2.18.0",
-  "notes": "63 mintaszámlap új rajzot kapott, és már 77 közül választhatsz. 30 ingyenes, 47 támogatói kulccsal használható.",
+  "versionCode": 24,
+  "versionName": "2.21.0",
+  "notes": "Számlapok exportálása fájlba és importálása, külön szín az Always-on kijelzőn. Javított bal oldali menü.",
   "files": {
     "exe": {
-      "url": "https://github.com/szsolt76/amazkit-public/releases/download/v2.18.0/AmazKit-2.18.0-windows-x64.exe",
-      "sha256": "5a50170bb5568cae419d14b745fdfa0f0eddc70a114b8320bc4259c28d66d609"
+      "url": "https://github.com/szsolt76/amazkit-public/releases/download/v2.21.0/AmazKit-2.21.0-windows-x64.exe",
+      "sha256": "480c7f29df56cde727db2b3d06a7e94d50894657fe10badc317f02552ba3a6b2"
     }
   }
 }
